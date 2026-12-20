@@ -1,0 +1,12 @@
+{
+  "name": "ledgerlite",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A tiny personal-expense library",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "quality": "node scripts/quality-gate.mjs"
+  },
+  "license": "MIT"
+}

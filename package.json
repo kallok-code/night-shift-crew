@@ -1,0 +1,19 @@
+{
+  "name": "night-shift-crew",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Night Shift hackathon (WeMakeDevs x Sonar x Future AGI): an Omega agent crew that fixes tech debt overnight with Tirion",
+  "license": "MIT",
+  "scripts": {
+    "night": "node crew/night-shift.mjs",
+    "night:dry": "NIGHT_MAX_PATROLS=1 NIGHT_HOURS=0.05 NIGHT_PATROL_INTERVAL_MIN=1 node crew/night-shift.mjs",
+    "test": "node --test sample-app/test/",
+    "quality": "node sample-app/scripts/quality-gate.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.8.1",
+    "@future-agi/omega-memory": "1.8.1",
+    "@future-agi/omega-sdk": "1.8.1"
+  }
+}

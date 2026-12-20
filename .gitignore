@@ -1,0 +1,7 @@
+node_modules/
+.omega/
+*-checkpoint.json.tmp
+*.log.tmp
+.env
+.DS_Store
+Thumbs.db

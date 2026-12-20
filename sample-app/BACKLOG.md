@@ -1,0 +1,18 @@
+# LedgerLite Backlog
+
+- [ ] NS-01 — parseMoney rejects more than two decimals (file: src/money.js)
+- [ ] NS-02 — negative amounts in formatMoney verified by tests (file: test/money.test.mjs)
+- [ ] NS-03 — monthKey uses local timezone (file: src/dates.js)
+- [ ] NS-04 — monthlySummary handles empty entries (file: src/report.js)
+- [ ] NS-05 — categoryTotals is case-insensitive (file: src/report.js)
+- [ ] NS-06 — parseCSV supports quoted fields with commas (file: src/csv.js)
+- [ ] NS-07 — parseCSV supports escaped quotes (file: src/csv.js)
+- [ ] NS-08 — add JSDoc to all exports in money.js (file: src/money.js)
+- [ ] NS-09 — fix README usage drift (summaryByMonth -> monthlySummary) (file: README.md)
+- [ ] NS-10 — fix README CLI drift (remove CLI section or mark planned) (file: README.md)
+- [ ] NS-11 — add dates.test.mjs (file: test/dates.test.mjs)
+- [ ] NS-12 — add csv.test.mjs (file: test/csv.test.mjs)
+- [ ] NS-13 — add rounding tests for parseMoney and formatMoney (file: test/money.test.mjs)
+- [ ] NS-14 — add test that index.js exports every function (file: test/index.test.mjs)
+- [ ] NS-15 — document CSV format in README (file: README.md)
+- [ ] NS-16 — add LICENSE note in README pointing to repo root MIT license (file: README.md)

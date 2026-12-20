@@ -1,0 +1,3 @@
+# Night Shift crew — unattended run log
+# Format: <UTC ISO-8601 timestamp> [role] message
+# Lines are appended by crew/night-shift.mjs; nothing in this file is edited by hand.
