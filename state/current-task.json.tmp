@@ -1,0 +1,9 @@
+{
+  "patrol": 0,
+  "task": {
+    "id": "NS-01",
+    "text": "parseMoney rejects more than two decimals (file: src/money.js)",
+    "line": "- [ ] NS-01 — parseMoney rejects more than two decimals (file: src/money.js)"
+  },
+  "excerpt": "/**\n * LedgerLite - Money helpers (amounts are integer cents).\n */\n\nexport function formatMoney(cents, currency = \"CAD\") {\n  const formatter = new Intl.NumberFormat(\"en-CA\", { style: \"currency\", currency });\n  return formatter.format(cents / 100);\n}\n\nexport function parseMoney(text) {\n  // TODO: parseMoney should reject more than two decimal places\n  if (typeof text !== \"string\") throw new TypeError(\"parseMoney expects a string\");\n  const cleaned = text.trim().replace(/^(CAD|USD|\\$)/i, \"\").replace(/,/g, \"\").trim();\n  if (!/^\\d+(\\.\\d+)?$/.test(cleaned)) {\n    throw new Error(`Invalid money format: ${text}`);\n  }\n  const [whole, frac = \"\"] = cleaned.split(\".\");\n  const cents = Number(whole) * 100 + Number((frac + \"00\").slice(0, 2));\n  return Number.isFinite(cents) ? cents : NaN;\n}\n"
+}

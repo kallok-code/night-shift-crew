@@ -1,0 +1,10 @@
+{
+  "runId": "night-20261220093343",
+  "startedAt": "2026-12-20T09:33:43.917Z",
+  "plannedEndAt": "2026-12-20T09:34:55.917Z",
+  "patrol": 0,
+  "completedPatrols": [],
+  "heartbeats": 0,
+  "model": "ollama:qwen3.5:4b",
+  "omegaCore": "1.8.1"
+}

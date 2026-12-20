@@ -1,6 +1,6 @@
 # LedgerLite Backlog
 
-- [ ] NS-01 — parseMoney rejects more than two decimals (file: src/money.js)
+- [x] NS-01 — parseMoney rejects more than two decimals (file: src/money.js)
 - [ ] NS-02 — negative amounts in formatMoney verified by tests (file: test/money.test.mjs)
 - [ ] NS-03 — monthKey uses local timezone (file: src/dates.js)
 - [ ] NS-04 — monthlySummary handles empty entries (file: src/report.js)

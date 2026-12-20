@@ -1,0 +1,4 @@
+{"at":"2026-12-20T09:33:43.976Z","superstep":0,"completed":["input"],"next":["scout"]}
+{"at":"2026-12-20T09:33:44.013Z","superstep":1,"completed":["input","scout"],"next":["plan"]}
+{"at":"2026-12-20T09:34:44.107Z","superstep":2,"completed":["input","scout","plan"],"next":["fix"]}
+{"at":"2026-12-20T09:36:32.150Z","superstep":3,"completed":["input","scout","plan","fix"],"next":["verify"]}

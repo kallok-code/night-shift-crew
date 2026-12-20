@@ -1,3 +1,11 @@
 # Night Shift crew — unattended run log
 # Format: <UTC ISO-8601 timestamp> [role] message
 # Lines are appended by crew/night-shift.mjs; nothing in this file is edited by hand.
+2026-12-20T09:33:43.921Z [run] start runId=night-20261220093343 hours=0.02 patrol_interval_min=1 model=ollama:qwen3.5:4b omega_core=1.8.1 node=v24.22.3
+2026-12-20T09:33:43.952Z [omega] start patrol=0 workflow=night-shift-patrol model=ollama:qwen3.5:4b
+2026-12-20T09:33:43.982Z [omega] checkpoint patrol=0 superstep=0 completed=[input] next=[scout]
+2026-12-20T09:33:43.995Z [scout] patrol=0 open=16 next=NS-01 "parseMoney rejects more than two decimals (file: src/money.js)"
+2026-12-20T09:33:44.018Z [omega] checkpoint patrol=0 superstep=1 completed=[input,scout] next=[plan]
+2026-12-20T09:34:44.113Z [omega] checkpoint patrol=0 superstep=2 completed=[input,scout,plan] next=[fix]
+2026-12-20T09:36:32.148Z [tirion] patrol=0 task=NS-01 session=sess_46a9580d3e21e7b8 exit=1 duration=108s
+2026-12-20T09:36:32.153Z [omega] checkpoint patrol=0 superstep=3 completed=[input,scout,plan,fix] next=[verify]
